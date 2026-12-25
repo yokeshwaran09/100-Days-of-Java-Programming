@@ -1,0 +1,32 @@
+
+public class Day3LiConditionalStatements {
+
+	public static void main(String[] args) {
+//		Largest of three numbers
+		
+		int a=200;
+		
+		int b=1000;
+		
+		int c=40;
+		
+		if(a>=b && a>=c) {
+			
+			System.out.println( a + " A is Largest Number");
+		}
+		
+		else if(b>=a && b>=c) {
+			
+			System.out.println( b + " B is Largest Number");
+		}
+		
+		else {
+			
+			System.out.println(c + " C is Largest Number");
+		}
+
+	}
+
+
+	}
+
