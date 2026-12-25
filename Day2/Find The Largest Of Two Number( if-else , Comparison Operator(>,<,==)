@@ -1,0 +1,21 @@
+public class day2linkedin {
+public static void main (String args[]) {
+//		
+//		int a=400;
+//		
+//		int b=400;
+//		
+//		if(a>b) {
+//			System.out.println("a is Largest Number");
+//		}
+//		
+//		else if(b>a) {
+//			System.out.println("b is Largest Number");
+//		}
+//		
+//		else {
+//			System.out.println("a and b Both are Equal");
+//		}
+//	}
+//		
+//	}
