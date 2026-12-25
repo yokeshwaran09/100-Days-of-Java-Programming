@@ -1,0 +1,23 @@
+
+public class day3LiConditionalStatements2 {
+
+	public static void main(String[] args) {
+		
+//		Leep Year or Not
+		
+		int year = 2008;
+		
+		if(year % 400 ==0|| 
+		(year % 4==0 && year % 100 != 0)) {
+			
+			System.out.println( year + " It is Leep Year");
+		} else {
+			
+			System.out.println( year + " It is Not leep year");
+		}
+
+	}
+
+}
+
+
