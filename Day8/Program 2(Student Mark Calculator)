@@ -1,0 +1,35 @@
+//Student Mark Calculator
+
+public class Day8Program2 {
+
+	public static void main(String[] args) {
+		
+		int [][]marks= {
+			{80,90,70},
+			{98,87,96},
+			{76,87,98}
+		};
+		
+		for(int i=0;i<marks.length;i++) {
+			
+			int total=0;
+			
+			for(int j=0;j<marks[i].length;j++) {
+				
+				total=total+marks[i][j];
+			}
+			double average=total/3.0;
+			
+			System.out.println("Student" + (i+1));
+			
+			System.out.println("Total:"+total);
+			
+			System.out.println("Average Marks:" + average);
+			
+			System.out.println();
+		
+		}
+
+	}
+
+}
