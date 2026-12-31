@@ -1,0 +1,32 @@
+//Reverse Each Number
+
+public class Day9Advance2DArrayProgram4 {
+
+	public static void main(String[] args) {
+		
+		int arr[][]= {
+				
+				{10,30,60},
+				
+				{20,40,70},
+				
+				{30,70,90}
+				
+		};
+		
+		for(int i=0;i< arr.length;i++) {
+			
+			for(int j= arr[i].length-1;j>=0;j--) {
+				
+				System.out.print(arr[i][j] + " ");
+				
+				
+			}
+			
+			System.out.println();
+			
+		}
+
+	}
+
+}
