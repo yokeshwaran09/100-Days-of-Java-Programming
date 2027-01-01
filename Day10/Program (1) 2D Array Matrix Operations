@@ -1,0 +1,32 @@
+//Addition Of Two Matrix
+
+public class Day10Program2DArrayMatrixOperations1 {
+
+	public static void main(String[] args) {
+		
+		int a[][]= {
+				{10,40},
+				{40,40}
+		};
+		
+		int b[][]= {
+				{10,40},
+				{40,40}
+		};
+		
+		int c[][]=new int[2][2];
+		
+		for(int i=0;i<2;i++) {
+			for (int j=0;j<2;j++) {
+				c[i][j]=a[i][j]+b[i][j];
+				
+				System.out.print(c[i][j] + " ");
+			}
+			
+			System.out.println();
+		}
+				
+
+	}
+
+}
