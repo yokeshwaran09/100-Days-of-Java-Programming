@@ -1,0 +1,28 @@
+//Calculate Total Sales of Each Product
+
+public class Day10Program2DArrayMatrixOperations3 {
+
+	public static void main(String[] args) {
+		
+		int sales[][]= {
+				{100,240,380},
+				{274,470,280},
+				{140,390,460}
+				
+		};
+		
+		for(int i=0;i<3;i++) {
+			
+			int total=0;
+			
+			for(int j=0;j<3;j++) {
+				
+				total+=sales[i][j];
+			}
+			
+			System.out.println("Product = "+ (i+1) +  " Total Sales : " + total);
+		}
+
+	}
+
+}
