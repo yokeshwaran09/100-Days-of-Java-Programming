@@ -1,0 +1,30 @@
+//Calculate Total Marks of Each Student
+
+public class Day10Program2DArrayMatrixOperations2 {
+
+	public static void main(String[] args) {
+		
+		int marks[][]= {
+				
+				{48,40,60},
+				{67,52,98},
+				{70,86,48}
+		};
+		
+		for(int i=0;i<3;i++) {
+			
+			int total=0;
+			
+			for(int j=0;j<3;j++) {
+				
+				total=total + marks[i][j];
+				
+			
+			}
+			
+			System.out.println("Student Marks = " + (i+1) + " Total Mark : " + total);
+		}
+
+	}
+
+}
